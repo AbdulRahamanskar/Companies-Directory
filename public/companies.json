@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "FLM - Frontline Edu Tech",
+    "location": "Hyderabad",
+    "industry": "EdTech",
+    "employees": 180,
+    "founded": 2021
+  },
+  {
+    "id": 2,
+    "name": "Greenfield Foods",
+    "location": "London",
+    "industry": "Food",
+    "employees": 50,
+    "founded": 2012
+  },
+  {
+    "id": 3,
+    "name": "BlueOcean Media",
+    "location": "Mumbai",
+    "industry": "Media",
+    "employees": 210,
+    "founded": 2018
+  },
+  {
+    "id": 4,
+    "name": "Stellar Fintech",
+    "location": "Bengaluru",
+    "industry": "Finance",
+    "employees": 80,
+    "founded": 2020
+  },
+  {
+    "id": 5,
+    "name": "Nimbus Cloud",
+    "location": "San Francisco",
+    "industry": "Cloud",
+    "employees": 500,
+    "founded": 2013
+  },
+  {
+    "id": 6,
+    "name": "Horizon AI",
+    "location": "Bengaluru",
+    "industry": "AI",
+    "employees": 65,
+    "founded": 2021
+  },
+  {
+    "id": 7,
+    "name": "Solaris Energy",
+    "location": "Berlin",
+    "industry": "Energy",
+    "employees": 230,
+    "founded": 2009
+  },
+  {
+    "id": 8,
+    "name": "Vertex Logistics",
+    "location": "New York",
+    "industry": "Logistics",
+    "employees": 150,
+    "founded": 2010
+  },
+  {
+    "id": 9,
+    "name": "AquaPure",
+    "location": "Sydney",
+    "industry": "Environment",
+    "employees": 40,
+    "founded": 2016
+  },
+  {
+    "id": 10,
+    "name": "Quantum Optics",
+    "location": "San Francisco",
+    "industry": "Hardware",
+    "employees": 95,
+    "founded": 2014
+  },
+  {
+    "id": 11,
+    "name": "Bytewave Games",
+    "location": "Seoul",
+    "industry": "Gaming",
+    "employees": 320,
+    "founded": 2008
+  },
+  {
+    "id": 12,
+    "name": "Maple Finance",
+    "location": "Toronto",
+    "industry": "Finance",
+    "employees": 210,
+    "founded": 2011
+  },
+  {
+    "id": 13,
+    "name": "FreshBite",
+    "location": "London",
+    "industry": "Food",
+    "employees": 60,
+    "founded": 2019
+  },
+  {
+    "id": 14,
+    "name": "Orbit Media",
+    "location": "Mumbai",
+    "industry": "Media",
+    "employees": 180,
+    "founded": 2017
+  },
+  {
+    "id": 15,
+    "name": "Lumen Health",
+    "location": "Boston",
+    "industry": "Healthcare",
+    "employees": 400,
+    "founded": 2005
+  },
+  {
+    "id": 16,
+    "name": "CloudNine",
+    "location": "San Francisco",
+    "industry": "Cloud",
+    "employees": 1200,
+    "founded": 2007
+  },
+  {
+    "id": 17,
+    "name": "Edge Security",
+    "location": "Tel Aviv",
+    "industry": "Security",
+    "employees": 220,
+    "founded": 2012
+  },
+  {
+    "id": 18,
+    "name": "Neptune Robotics",
+    "location": "Tokyo",
+    "industry": "Robotics",
+    "employees": 140,
+    "founded": 2016
+  },
+  {
+    "id": 19,
+    "name": "Praxis Labs",
+    "location": "Berlin",
+    "industry": "Education",
+    "employees": 30,
+    "founded": 2022
+  },
+  {
+    "id": 20,
+    "name": "Cascade Analytics",
+    "location": "Bengaluru",
+    "industry": "Data",
+    "employees": 85,
+    "founded": 2018
+  },
+  {
+    "id": 21,
+    "name": "Saffron Textiles",
+    "location": "Dhaka",
+    "industry": "Manufacturing",
+    "employees": 500,
+    "founded": 2000
+  },
+  {
+    "id": 22,
+    "name": "OrbitX Transport",
+    "location": "Mumbai",
+    "industry": "Logistics",
+    "employees": 250,
+    "founded": 2010
+  },
+  {
+    "id": 23,
+    "name": "Helix Biotech",
+    "location": "Boston",
+    "industry": "Biotech",
+    "employees": 75,
+    "founded": 2014
+  },
+  {
+    "id": 24,
+    "name": "PixelCraft",
+    "location": "Seoul",
+    "industry": "Design",
+    "employees": 45,
+    "founded": 2013
+  },
+  {
+    "id": 25,
+    "name": "Zenith Motors",
+    "location": "Detroit",
+    "industry": "Automotive",
+    "employees": 800,
+    "founded": 1998
+  },
+  {
+    "id": 26,
+    "name": "Coral Travel",
+    "location": "Sydney",
+    "industry": "Travel",
+    "employees": 55,
+    "founded": 2011
+  },
+  {
+    "id": 27,
+    "name": "MintPay",
+    "location": "London",
+    "industry": "Fintech",
+    "employees": 130,
+    "founded": 2019
+  },
+  {
+    "id": 28,
+    "name": "Nova Systems",
+    "location": "Toronto",
+    "industry": "Software",
+    "employees": 210,
+    "founded": 2010
+  },
+  {
+    "id": 29,
+    "name": "Peak Outdoors",
+    "location": "Vancouver",
+    "industry": "Retail",
+    "employees": 95,
+    "founded": 2015
+  },
+  {
+    "id": 30,
+    "name": "Aurora Studios",
+    "location": "Los Angeles",
+    "industry": "Media",
+    "employees": 300,
+    "founded": 2003
+  }
+]
